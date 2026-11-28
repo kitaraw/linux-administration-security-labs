@@ -1,0 +1,12 @@
+info
+OS_RESULT.tar
+main.cf
+cron.txt
+sasl_passwd*
+authorized_keys
+sshd_config
+sshd_effective.txt
+ssh_test.txt
+iptables*.txt
+ip6tables*.txt
+*.log
